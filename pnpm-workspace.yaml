@@ -1,0 +1,4 @@
+allowBuilds:
+  bcrypt: true
+minimumReleaseAgeExclude:
+  - logbook-client@1.0.0
